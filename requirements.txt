@@ -1,0 +1,17 @@
+#this file is used to install for all the dependences in project 
+#if you have old dependencies delete it and install new dependiences delete  #rmdir /s /q venv
+# Use pip list to check installed packages
+#pip list
+
+sentence-transformers
+langchain
+flask
+pypdf
+python-dotenv
+pinecone[grpc]
+langchain-pinecone
+langchain_community
+langchain_openai
+langchain_experimental
+google-generativeai
+langchain-google-genai

@@ -1,0 +1,15 @@
+echo "# Medical-chatbot" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Aman99052/Medical-chatbot.git
+git push -u origin main
+
+echo "# Medical-chatbot" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Aman99052/Medical-chatbot.git
+git push -u origin main
